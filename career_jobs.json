@@ -1,21 +1,26 @@
 {
- "generated_at_utc": "2027-01-01T10:59:53Z",
+ "generated_at_utc": "2027-01-01T15:04:40Z",
  "stats": {
   "companies_in_list": 10,
   "discovery_done": 10,
   "careers_pages_found": 7,
   "companies_scanned_today": 7,
-  "companies_with_relevant_jobs_today": 2,
+  "companies_with_relevant_jobs_today": 1,
   "new_jobs_today": 0,
   "jobs_in_feed": 16,
   "tier1_jobs_in_feed": 14,
-  "unreadable_today": 1,
+  "unreadable_today": 2,
   "ats_breakdown": {
    "generic": 7
   },
-  "runtime_minutes": 0.1
+  "runtime_minutes": 0.2
  },
  "unreadable_companies_today": [
+  {
+   "name": "NADIA Global",
+   "careers_page": "https://nadia-me.com/search-jobs",
+   "reason": "ReadTimeout: HTTPSConnectionPool(host='nadia-me.com', port=443): Read timed out. (read timeout=8)"
+  },
   {
    "name": "Robert Walters Middle East",
    "careers_page": "https://www.robertwalters.ae/jobs/jobs-in-dubai.html",
@@ -43,7 +48,7 @@
    "tier": 1,
    "first_seen": "2026-12-15T23:00:25Z",
    "description": "Skip to main navigation",
-   "last_seen": "2027-01-01T10:59:53Z"
+   "last_seen": "2027-01-01T15:04:40Z"
   },
   {
    "title": "FP&A Manager",
@@ -87,7 +92,7 @@
    "tier": 1,
    "first_seen": "2026-11-12T12:32:32Z",
    "description": "Skip to main navigation",
-   "last_seen": "2027-01-01T10:59:53Z"
+   "last_seen": "2027-01-01T15:04:40Z"
   },
   {
    "title": "Finance Analyst",
@@ -98,7 +103,7 @@
    "tier": 1,
    "first_seen": "2026-11-12T12:32:32Z",
    "description": "Skip to main navigation",
-   "last_seen": "2027-01-01T10:59:53Z"
+   "last_seen": "2027-01-01T15:04:40Z"
   },
   {
    "title": "Senior FP&A Analyst",
@@ -109,7 +114,7 @@
    "tier": 1,
    "first_seen": "2026-11-12T12:32:32Z",
    "description": "Skip to main navigation",
-   "last_seen": "2027-01-01T10:59:53Z"
+   "last_seen": "2027-01-01T15:04:40Z"
   },
   {
    "title": "Credit Analyst/Manager - Well Backed Fintech - Abu Dhabi",
@@ -120,7 +125,7 @@
    "tier": 1,
    "first_seen": "2026-11-12T12:32:32Z",
    "description": "Skip to main navigation",
-   "last_seen": "2027-01-01T10:59:53Z"
+   "last_seen": "2027-01-01T15:04:40Z"
   },
   {
    "title": "Tax Compliance Coordination Analyst",
@@ -153,7 +158,7 @@
    "tier": 1,
    "first_seen": "2026-11-12T12:32:32Z",
    "description": "Skip to main navigation",
-   "last_seen": "2027-01-01T10:59:53Z"
+   "last_seen": "2027-01-01T15:04:40Z"
   },
   {
    "title": "Real Estate Analyst - Multi Asset Investment Firm - Dubai",
@@ -164,7 +169,7 @@
    "tier": 1,
    "first_seen": "2026-11-12T12:32:32Z",
    "description": "Skip to main navigation",
-   "last_seen": "2027-01-01T10:59:53Z"
+   "last_seen": "2027-01-01T15:04:40Z"
   },
   {
    "title": "ANALYST",
